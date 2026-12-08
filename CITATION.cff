@@ -1,0 +1,22 @@
+cff-version: 1.2.0
+title: "Vietnamese Đạo Mẫu (Mother Goddess Worship) Open Cultural Heritage Dataset"
+message: "If you use this dataset in research, journalism, GIS, or AI benchmarks, please cite it using the metadata below."
+type: dataset
+authors:
+  - name: "ADELA Đạo Mẫu Digital Heritage Archive"
+    city: "Hanoi"
+    country: "VN"
+    email: "lienhe@adela.com.vn"
+version: "1.0.0"
+date-released: "2026-12-08"
+license: "CC-BY-4.0"
+url: "https://daomau.adela.com.vn/en/dataset/"
+repository-code: "https://github.com/tunv0405dm-source/dao-mau-open-heritage-dataset"
+keywords:
+  - "Dao Mau"
+  - "Vietnamese Mother Goddess worship"
+  - "UNESCO Intangible Cultural Heritage"
+  - "Hau Dong"
+  - "Chau Van"
+  - "Cultural Geography"
+  - "Multilingual Dataset"

@@ -1,0 +1,939 @@
+{
+  "name": "Vietnamese Đạo Mẫu (Mother Goddess Worship) Open Cultural Heritage Dataset",
+  "version": "1.0.0",
+  "license": "CC-BY-4.0 (https://creativecommons.org/licenses/by/4.0/)",
+  "publisher": {
+    "name": "ADELA Building JSC",
+    "url": "https://daomau.adela.com.vn/en/",
+    "email": "lienhe@adela.com.vn"
+  },
+  "unesco_reference": "https://ich.unesco.org/en/RL/practices-related-to-the-viet-beliefs-in-the-mother-goddesses-of-three-realms-01064",
+  "wikidata_entities": {
+    "dao_mau": "Q5221505",
+    "len_dong": "Q6711248",
+    "chau_van": "Q5119040"
+  },
+  "updated": "2026-12-08",
+  "counts": {
+    "spirits": 22,
+    "shrines": 15,
+    "glossary_terms": 18,
+    "festivals": 16
+  },
+  "spirits": [
+    {
+      "id": "tamtoa",
+      "name_en": "The Three Holy Mothers",
+      "name_vi": "Thỉnh Tam Tòa Thánh Mẫu",
+      "name_zh": "三座圣母",
+      "group": "mau",
+      "robe_hex": "#c8242a",
+      "palace": "Tứ phủ",
+      "url_en": "https://daomau.adela.com.vn/en/rituals/tam-toa-thanh-mau/",
+      "url_vi": "https://daomau.adela.com.vn/vi/gia/tam-toa-thanh-mau/",
+      "url_zh": "https://daomau.adela.com.vn/zh/rituals/tam-toa-thanh-mau/"
+    },
+    {
+      "id": "chualm",
+      "name_en": "Lord Lê Mại",
+      "name_vi": "Chúa Lê Mại",
+      "name_zh": "黎买主",
+      "group": "chua",
+      "robe_hex": "#1b1418",
+      "palace": "Nhạc phủ",
+      "url_en": "https://daomau.adela.com.vn/en/rituals/chua-le-mai/",
+      "url_vi": "https://daomau.adela.com.vn/vi/gia/chua-le-mai/",
+      "url_zh": "https://daomau.adela.com.vn/zh/rituals/chua-le-mai/"
+    },
+    {
+      "id": "chuanh",
+      "name_en": "Lady of Nguyệt Hồ",
+      "name_vi": "Chúa Đệ Nhị Nguyệt Hồ",
+      "name_zh": "月湖第二主婆",
+      "group": "chua",
+      "robe_hex": "#2f86b8",
+      "palace": "Nhạc phủ",
+      "url_en": "https://daomau.adela.com.vn/en/rituals/chua-de-nhi-nguyet-ho/",
+      "url_vi": "https://daomau.adela.com.vn/vi/gia/chua-de-nhi-nguyet-ho/",
+      "url_zh": "https://daomau.adela.com.vn/zh/rituals/chua-de-nhi-nguyet-ho/"
+    },
+    {
+      "id": "chuatb",
+      "name_en": "Lady of Thác Bờ",
+      "name_vi": "Chúa Thác Bờ",
+      "name_zh": "瀑岸主婆",
+      "group": "chua",
+      "robe_hex": "#f2ead8",
+      "palace": "Nhạc phủ",
+      "url_en": "https://daomau.adela.com.vn/en/rituals/chua-thac-bo/",
+      "url_vi": "https://daomau.adela.com.vn/vi/gia/chua-thac-bo/",
+      "url_zh": "https://daomau.adela.com.vn/zh/rituals/chua-thac-bo/"
+    },
+    {
+      "id": "chuanp",
+      "name_en": "Lady of Five Directions",
+      "name_vi": "Chúa Bà Năm Phương",
+      "name_zh": "五方主婆",
+      "group": "chua",
+      "robe_hex": "#f2efe6",
+      "palace": null,
+      "url_en": "https://daomau.adela.com.vn/en/rituals/chua-ba-nam-phuong/",
+      "url_vi": "https://daomau.adela.com.vn/vi/gia/chua-ba-nam-phuong/",
+      "url_zh": "https://daomau.adela.com.vn/zh/rituals/chua-ba-nam-phuong/"
+    },
+    {
+      "id": "quannhat",
+      "name_en": "The First Mandarin",
+      "name_vi": "Quan Lớn Đệ Nhất",
+      "name_zh": "第一官大人",
+      "group": "quan",
+      "robe_hex": "#c8242a",
+      "palace": "Thiên phủ",
+      "url_en": "https://daomau.adela.com.vn/en/rituals/quan-lon-de-nhat/",
+      "url_vi": "https://daomau.adela.com.vn/vi/gia/quan-lon-de-nhat/",
+      "url_zh": "https://daomau.adela.com.vn/zh/rituals/quan-lon-de-nhat/"
+    },
+    {
+      "id": "quannhi",
+      "name_en": "The Second Mandarin",
+      "name_vi": "Quan Lớn Đệ Nhị",
+      "name_zh": "第二官大人",
+      "group": "quan",
+      "robe_hex": "#1f8a6a",
+      "palace": "Nhạc phủ",
+      "url_en": "https://daomau.adela.com.vn/en/rituals/quan-lon-de-nhi/",
+      "url_vi": "https://daomau.adela.com.vn/vi/gia/quan-lon-de-nhi/",
+      "url_zh": "https://daomau.adela.com.vn/zh/rituals/quan-lon-de-nhi/"
+    },
+    {
+      "id": "quantam",
+      "name_en": "The Third Mandarin",
+      "name_vi": "Quan Lớn Đệ Tam",
+      "name_zh": "第三官大人",
+      "group": "quan",
+      "robe_hex": "#f2ead8",
+      "palace": "Thoải phủ",
+      "url_en": "https://daomau.adela.com.vn/en/rituals/quan-lon-de-tam/",
+      "url_vi": "https://daomau.adela.com.vn/vi/gia/quan-lon-de-tam/",
+      "url_zh": "https://daomau.adela.com.vn/zh/rituals/quan-lon-de-tam/"
+    },
+    {
+      "id": "quantu",
+      "name_en": "The Fourth Mandarin",
+      "name_vi": "Quan Lớn Đệ Tứ",
+      "name_zh": "第四官大人",
+      "group": "quan",
+      "robe_hex": "#e8b13a",
+      "palace": null,
+      "url_en": "https://daomau.adela.com.vn/en/rituals/quan-lon-de-tu/",
+      "url_vi": "https://daomau.adela.com.vn/vi/gia/quan-lon-de-tu/",
+      "url_zh": "https://daomau.adela.com.vn/zh/rituals/quan-lon-de-tu/"
+    },
+    {
+      "id": "quanngu",
+      "name_en": "The Fifth Mandarin",
+      "name_vi": "Quan Lớn Đệ Ngũ",
+      "name_zh": "第五官大人",
+      "group": "quan",
+      "robe_hex": "#1f4fb0",
+      "palace": "Thoải phủ",
+      "url_en": "https://daomau.adela.com.vn/en/rituals/quan-lon-de-ngu/",
+      "url_vi": "https://daomau.adela.com.vn/vi/gia/quan-lon-de-ngu/",
+      "url_zh": "https://daomau.adela.com.vn/zh/rituals/quan-lon-de-ngu/"
+    },
+    {
+      "id": "chaudn",
+      "name_en": "Second Royal Mountain Lady",
+      "name_vi": "Chầu Đệ Nhị Thượng Ngàn",
+      "name_zh": "上岸第二朝婆",
+      "group": "chau",
+      "robe_hex": "#1f8a78",
+      "palace": "Nhạc phủ",
+      "url_en": "https://daomau.adela.com.vn/en/rituals/chau-de-nhi-thuong-ngan/",
+      "url_vi": "https://daomau.adela.com.vn/vi/gia/chau-de-nhi-thuong-ngan/",
+      "url_zh": "https://daomau.adela.com.vn/zh/rituals/chau-de-nhi-thuong-ngan/"
+    },
+    {
+      "id": "chaulu",
+      "name_en": "The Sixth Royal Lady",
+      "name_vi": "Chầu Lục Cung Nương",
+      "name_zh": "六宫娘朝婆",
+      "group": "chau",
+      "robe_hex": "#b3202c",
+      "palace": "Nhạc phủ",
+      "url_en": "https://daomau.adela.com.vn/en/rituals/chau-luc-cung-nuong/",
+      "url_vi": "https://daomau.adela.com.vn/vi/gia/chau-luc-cung-nuong/",
+      "url_zh": "https://daomau.adela.com.vn/zh/rituals/chau-luc-cung-nuong/"
+    },
+    {
+      "id": "chaube",
+      "name_en": "Little Lady of Bắc Lệ",
+      "name_vi": "Chầu Bé Bắc Lệ",
+      "name_zh": "北丽小朝婆",
+      "group": "chau",
+      "robe_hex": "#1c1a1e",
+      "palace": "Nhạc phủ",
+      "url_en": "https://daomau.adela.com.vn/en/rituals/chau-be-bac-le/",
+      "url_vi": "https://daomau.adela.com.vn/vi/gia/chau-be-bac-le/",
+      "url_zh": "https://daomau.adela.com.vn/zh/rituals/chau-be-bac-le/"
+    },
+    {
+      "id": "ongbo",
+      "name_en": "Prince Bơ of the Waters",
+      "name_vi": "Quan Hoàng Bơ",
+      "name_zh": "水宫黄菠王爷",
+      "group": "hoang",
+      "robe_hex": "#f3efe6",
+      "palace": "Thoải phủ",
+      "url_en": "https://daomau.adela.com.vn/en/rituals/quan-hoang-bo/",
+      "url_vi": "https://daomau.adela.com.vn/vi/gia/quan-hoang-bo/",
+      "url_zh": "https://daomau.adela.com.vn/zh/rituals/quan-hoang-bo/"
+    },
+    {
+      "id": "ongbay",
+      "name_en": "The Seventh Prince",
+      "name_vi": "Ông Hoàng Bảy",
+      "name_zh": "七王爷",
+      "group": "hoang",
+      "robe_hex": "#5a2d6b",
+      "palace": "Nhạc phủ",
+      "url_en": "https://daomau.adela.com.vn/en/rituals/ong-hoang-bay/",
+      "url_vi": "https://daomau.adela.com.vn/vi/gia/ong-hoang-bay/",
+      "url_zh": "https://daomau.adela.com.vn/zh/rituals/ong-hoang-bay/"
+    },
+    {
+      "id": "ongmuoi",
+      "name_en": "The Tenth Prince",
+      "name_vi": "Ông Hoàng Mười",
+      "name_zh": "十王爷",
+      "group": "hoang",
+      "robe_hex": "#e2b53a",
+      "palace": null,
+      "url_en": "https://daomau.adela.com.vn/en/rituals/ong-hoang-muoi/",
+      "url_vi": "https://daomau.adela.com.vn/vi/gia/ong-hoang-muoi/",
+      "url_zh": "https://daomau.adela.com.vn/zh/rituals/ong-hoang-muoi/"
+    },
+    {
+      "id": "codoi2",
+      "name_en": "Second Mountain Lady",
+      "name_vi": "Cô Đôi Thượng Ngàn",
+      "name_zh": "上岸二圣姑",
+      "group": "co",
+      "robe_hex": "#4a9a8a",
+      "palace": "Nhạc phủ",
+      "url_en": "https://daomau.adela.com.vn/en/rituals/co-doi-thuong-ngan/",
+      "url_vi": "https://daomau.adela.com.vn/vi/gia/co-doi-thuong-ngan/",
+      "url_zh": "https://daomau.adela.com.vn/zh/rituals/co-doi-thuong-ngan/"
+    },
+    {
+      "id": "cobo",
+      "name_en": "Lady Bơ of the Waters",
+      "name_vi": "Cô Bơ Thoải Cung",
+      "name_zh": "水宫菠圣姑",
+      "group": "co",
+      "robe_hex": "#f4f1ea",
+      "palace": "Thoải phủ",
+      "url_en": "https://daomau.adela.com.vn/en/rituals/co-bo-thoai-cung/",
+      "url_vi": "https://daomau.adela.com.vn/vi/gia/co-bo-thoai-cung/",
+      "url_zh": "https://daomau.adela.com.vn/zh/rituals/co-bo-thoai-cung/"
+    },
+    {
+      "id": "cosau",
+      "name_en": "Sixth Mountain Lady",
+      "name_vi": "Cô Sáu Sơn Trang",
+      "name_zh": "山庄六圣姑",
+      "group": "co",
+      "robe_hex": "#b98ad0",
+      "palace": "Nhạc phủ",
+      "url_en": "https://daomau.adela.com.vn/en/rituals/co-sau-son-trang/",
+      "url_vi": "https://daomau.adela.com.vn/vi/gia/co-sau-son-trang/",
+      "url_zh": "https://daomau.adela.com.vn/zh/rituals/co-sau-son-trang/"
+    },
+    {
+      "id": "cochin",
+      "name_en": "The Ninth Lady",
+      "name_vi": "Cô Chín Sòng Sơn",
+      "name_zh": "松山九圣姑",
+      "group": "co",
+      "robe_hex": "#ec6ea6",
+      "palace": "Thiên phủ",
+      "url_en": "https://daomau.adela.com.vn/en/rituals/co-chin-song-son/",
+      "url_vi": "https://daomau.adela.com.vn/vi/gia/co-chin-song-son/",
+      "url_zh": "https://daomau.adela.com.vn/zh/rituals/co-chin-song-son/"
+    },
+    {
+      "id": "cobe2",
+      "name_en": "Little Mountain Lady",
+      "name_vi": "Cô Bé Thượng Ngàn",
+      "name_zh": "上岸小圣姑",
+      "group": "co",
+      "robe_hex": "#1c1a22",
+      "palace": "Nhạc phủ",
+      "url_en": "https://daomau.adela.com.vn/en/rituals/co-be-thuong-ngan/",
+      "url_vi": "https://daomau.adela.com.vn/vi/gia/co-be-thuong-ngan/",
+      "url_zh": "https://daomau.adela.com.vn/zh/rituals/co-be-thuong-ngan/"
+    },
+    {
+      "id": "caube",
+      "name_en": "The Little Temple Prince",
+      "name_vi": "Cậu Bé Bản Đền",
+      "name_zh": "本庙小圣舅",
+      "group": "cau",
+      "robe_hex": "#1f7a4e",
+      "palace": null,
+      "url_en": "https://daomau.adela.com.vn/en/rituals/cau-be-ban-den/",
+      "url_vi": "https://daomau.adela.com.vn/vi/gia/cau-be-ban-den/",
+      "url_zh": "https://daomau.adela.com.vn/zh/rituals/cau-be-ban-den/"
+    }
+  ],
+  "shrines": [
+    {
+      "id": "tamtoa",
+      "name_vi": "Phủ Dầy (Quần thể di tích Phủ Chính Tiên Hương – Vân Cát)",
+      "name_en": "Phủ Dầy Mother Goddess Sanctuary",
+      "location": "Vụ Bản, Nam Định",
+      "palace": "thien",
+      "latitude": 20.3533,
+      "longitude": 106.0967,
+      "google_maps": "https://www.google.com/maps/search/?api=1&query=20.3533,106.0967"
+    },
+    {
+      "id": "phutayho",
+      "name_vi": "Phủ Tây Hồ",
+      "name_en": "Phủ Tây Hồ (West Lake Mother Goddess Temple)",
+      "location": "Tây Hồ, Hà Nội",
+      "palace": "thien",
+      "latitude": 21.0664,
+      "longitude": 105.8236,
+      "google_maps": "https://www.google.com/maps/search/?api=1&query=21.0664,105.8236"
+    },
+    {
+      "id": "chuanh",
+      "name_vi": "Đền Chúa Nguyệt Hồ (Từ Linh Nguyệt Hồ)",
+      "name_en": "Nguyệt Hồ Temple",
+      "location": "Yên Thế, Bắc Giang",
+      "palace": "nhac",
+      "latitude": 21.458,
+      "longitude": 106.195,
+      "google_maps": "https://www.google.com/maps/search/?api=1&query=21.458,106.195"
+    },
+    {
+      "id": "chuatb",
+      "name_vi": "Đền Chúa Thác Bờ",
+      "name_en": "Chúa Thác Bờ Temple",
+      "location": "Cao Phong – Đà Bắc, Hòa Bình",
+      "palace": "nhac",
+      "latitude": 20.8175,
+      "longitude": 105.215,
+      "google_maps": "https://www.google.com/maps/search/?api=1&query=20.8175,105.215"
+    },
+    {
+      "id": "quannhat",
+      "name_vi": "Đền Đồng Bằng",
+      "name_en": "Đồng Bằng Temple",
+      "location": "Quỳnh Phụ, Thái Bình",
+      "palace": "thoai",
+      "latitude": 20.6258,
+      "longitude": 106.386,
+      "google_maps": "https://www.google.com/maps/search/?api=1&query=20.6258,106.386"
+    },
+    {
+      "id": "quantam",
+      "name_vi": "Đền Lảnh Giang",
+      "name_en": "Lảnh Giang Temple",
+      "location": "Duy Tiên, Hà Nam",
+      "palace": "thoai",
+      "latitude": 20.6272,
+      "longitude": 105.9525,
+      "google_maps": "https://www.google.com/maps/search/?api=1&query=20.6272,105.9525"
+    },
+    {
+      "id": "quanngu",
+      "name_vi": "Đền Tranh (Đền Quan Lớn Tuần Tranh)",
+      "name_en": "Tranh Temple",
+      "location": "Ninh Giang, Hải Dương",
+      "palace": "thoai",
+      "latitude": 20.5489,
+      "longitude": 106.4522,
+      "google_maps": "https://www.google.com/maps/search/?api=1&query=20.5489,106.4522"
+    },
+    {
+      "id": "chaudn",
+      "name_vi": "Đền Đông Cuông",
+      "name_en": "Đông Cuông Temple",
+      "location": "Văn Yên, Yên Bái",
+      "palace": "nhac",
+      "latitude": 21.8492,
+      "longitude": 104.757,
+      "google_maps": "https://www.google.com/maps/search/?api=1&query=21.8492,104.757"
+    },
+    {
+      "id": "chaulu",
+      "name_vi": "Đền Chầu Lục (Lục Cung Linh Từ / Đền Chín Tư)",
+      "name_en": "Chầu Lục Temple (Lục Cung Linh Từ)",
+      "location": "Hữu Lũng, Lạng Sơn",
+      "palace": "nhac",
+      "latitude": 21.562,
+      "longitude": 106.324,
+      "google_maps": "https://www.google.com/maps/search/?api=1&query=21.562,106.324"
+    },
+    {
+      "id": "chaube",
+      "name_vi": "Đền Bắc Lệ",
+      "name_en": "Bắc Lệ Temple",
+      "location": "Hữu Lũng, Lạng Sơn",
+      "palace": "nhac",
+      "latitude": 21.5154,
+      "longitude": 106.4293,
+      "google_maps": "https://www.google.com/maps/search/?api=1&query=21.5154,106.4293"
+    },
+    {
+      "id": "ongbay",
+      "name_vi": "Đền Bảo Hà (Đền Ông Hoàng Bảy)",
+      "name_en": "Bảo Hà Temple (Ông Hoàng Bảy)",
+      "location": "Bảo Yên, Lào Cai",
+      "palace": "nhac",
+      "latitude": 22.0235,
+      "longitude": 104.4412,
+      "google_maps": "https://www.google.com/maps/search/?api=1&query=22.0235,104.4412"
+    },
+    {
+      "id": "ongmuoi",
+      "name_vi": "Đền Ông Hoàng Mười",
+      "name_en": "Ông Hoàng Mười Temple",
+      "location": "Hưng Nguyên, Nghệ An",
+      "palace": "dia",
+      "latitude": 18.6399,
+      "longitude": 105.5325,
+      "google_maps": "https://www.google.com/maps/search/?api=1&query=18.6399,105.5325"
+    },
+    {
+      "id": "cobo",
+      "name_vi": "Đền Cô Bơ (Đền Ba Bông)",
+      "name_en": "Cô Bơ Temple (Ba Bông)",
+      "location": "Hà Trung, Thanh Hóa",
+      "palace": "thoai",
+      "latitude": 20.085,
+      "longitude": 105.892,
+      "google_maps": "https://www.google.com/maps/search/?api=1&query=20.085,105.892"
+    },
+    {
+      "id": "cosau",
+      "name_vi": "Đền Chầu Lục – Cung Cô Sáu Sơn Trang",
+      "name_en": "Cô Sáu Shrine at Chín Tư",
+      "location": "Hữu Lũng, Lạng Sơn",
+      "palace": "nhac",
+      "latitude": 21.562,
+      "longitude": 106.324,
+      "google_maps": "https://www.google.com/maps/search/?api=1&query=21.562,106.324"
+    },
+    {
+      "id": "cochin",
+      "name_vi": "Đền Sòng Sơn – Đền Cô Chín Giếng",
+      "name_en": "Sòng Sơn & Cô Chín Temple",
+      "location": "Bỉm Sơn, Thanh Hóa",
+      "palace": "thien",
+      "latitude": 20.0825,
+      "longitude": 105.895,
+      "google_maps": "https://www.google.com/maps/search/?api=1&query=20.0825,105.895"
+    }
+  ],
+  "glossary": [
+    {
+      "id": "dao-mau",
+      "en": {
+        "term": "Đạo Mẫu",
+        "definition": "Vietnam's indigenous Mother Goddess worship honoring maternal nature deities and national heroes across cosmic realms, inscribed by UNESCO in 2016 as Intangible Cultural Heritage of Humanity."
+      },
+      "vi": {
+        "term": "Đạo Mẫu",
+        "definition": "Tín ngưỡng bản địa thuần Việt tôn thờ các vị Thánh Mẫu cai quản miền thiên nhiên và các nhân vật lịch sử có công với dân nước, được UNESCO ghi danh Di sản văn hóa phi vật thể đại diện của nhân loại năm 2016."
+      },
+      "zh": {
+        "term": "越南母道（Đạo Mẫu）",
+        "definition": "越南本土圣母信仰，敬奉掌管自然空间与护佑苍生的圣母及民族先贤，2016年被联合国教科文组织列入人类非物质文化遗产代表作名录。"
+      }
+    },
+    {
+      "id": "tu-phu",
+      "en": {
+        "term": "Tứ Phủ (Four Palaces)",
+        "definition": "The four cosmic realms of Đạo Mẫu—Thiên Phủ (Heaven, Red), Nhạc Phủ (Mountains & Forests, Green), Thoải Phủ (Water, White), and Địa Phủ (Earth, Yellow)."
+      },
+      "vi": {
+        "term": "Tứ phủ",
+        "definition": "Hệ thống bốn miền vũ trụ trong Đạo Mẫu: Thiên phủ (Trời – Đỏ), Nhạc phủ (Rừng núi – Xanh lá), Thoải phủ (Sông nước – Trắng) và Địa phủ (Đất – Vàng)."
+      },
+      "zh": {
+        "term": "四府（Tứ Phủ）",
+        "definition": "越南母道中的四大宇宙空间：天府（天界，红）、岳府（山林，绿）、水府（江河，白）与地府（大地，黄）。"
+      }
+    },
+    {
+      "id": "tam-phu",
+      "en": {
+        "term": "Tam Phủ (Three Realms)",
+        "definition": "The three core realms recognized in the 2016 UNESCO inscription—Heaven, Mountains & Forests, and Water—ruled by Tam Tòa Thánh Mẫu."
+      },
+      "vi": {
+        "term": "Tam phủ",
+        "definition": "Ba miền vũ trụ cốt lõi (Thiên phủ, Nhạc phủ, Thoải phủ) gắn với danh hiệu di sản UNESCO 2016 \"Thực hành Tín ngưỡng thờ Mẫu Tam phủ của người Việt\"."
+      },
+      "zh": {
+        "term": "三府（Tam Phủ）",
+        "definition": "天、山林、水三大核心空间，对应2016年联合国教科文组织“越南三府圣母信仰相关实践”非遗名录。"
+      }
+    },
+    {
+      "id": "hau-dong",
+      "en": {
+        "term": "Hầu Đồng (Lên Đồng)",
+        "definition": "The signature ceremonial performance of Đạo Mẫu where a medium changes color-coded silk robes to embody spirits of the Four Palaces accompanied by Chầu Văn music and sacred dances."
+      },
+      "vi": {
+        "term": "Hầu đồng (Lên đồng)",
+        "definition": "Nghi lễ diễn xướng dân gian cốt lõi của Đạo Mẫu, trong đó thanh đồng thay khăn áo theo màu Tứ phủ để tái hiện hình tượng, điệu múa và điển tích các vị Thánh trong tiếng hát Chầu văn."
+      },
+      "zh": {
+        "term": "候童 / 上童（Hầu Đồng）",
+        "definition": "越南母道最具代表性的礼仪表演艺术：灵媒随朝文音乐更换四府色彩礼袍，以舞蹈与礼仪再现诸位神灵的品格与传说。"
+      }
+    },
+    {
+      "id": "chau-van",
+      "en": {
+        "term": "Chầu Văn (Hát Văn)",
+        "definition": "Traditional Vietnamese ritual folk music led by the đàn nguyệt moon lute, phách clappers, and drums, narrating spirit legends and pacing every Hầu Đồng sequence."
+      },
+      "vi": {
+        "term": "Hát Chầu văn (Hát văn)",
+        "definition": "Loại hình âm nhạc tín ngưỡng cổ truyền với đàn nguyệt, phách, trống đế và ca từ giàu chất thơ, kể sự tích các vị Thánh và dẫn nhịp trọn vẹn vấn hầu."
+      },
+      "zh": {
+        "term": "朝文音乐（Chầu Văn）",
+        "definition": "以越南月琴、硬木拍板与礼鼓为主奏的传统礼仪音乐，通过诗歌吟唱传颂神灵事迹并掌控候童仪式节奏。"
+      }
+    },
+    {
+      "id": "thanh-dong",
+      "en": {
+        "term": "Thanh Đồng (Spirit Medium)",
+        "definition": "The ceremonial practitioner (male or female) who performs Hầu Đồng sequences before the altar, preserving ritual etiquette, costume heritage, and community blessings."
+      },
+      "vi": {
+        "term": "Thanh đồng",
+        "definition": "Người thực hành nghi lễ hầu đồng trước điện thờ (gồm cả đồng nam và đồng nữ), đảm nhiệm việc gìn giữ nghi thức, khăn áo và diễn xướng chuẩn mực theo truyền thống."
+      },
+      "zh": {
+        "term": "灵媒（Thanh Đồng）",
+        "definition": "在神坛前主持候童仪式的传承实践者（男女皆可），负责演绎服饰、舞蹈与传统礼仪。"
+      }
+    },
+    {
+      "id": "cung-van",
+      "en": {
+        "term": "Cung Văn (Ritual Musicians)",
+        "definition": "Folk vocalists and instrumentalists seated beside the altar who play live Chầu Văn melodies and sing sacred biographies throughout a Hầu Đồng ceremony."
+      },
+      "vi": {
+        "term": "Cung văn",
+        "definition": "Các nghệ nhân vừa đàn vừa hát văn chầu bên cạnh điện thờ, trực tiếp điều phối tiết tấu, làn điệu và kể chuyện tích Thánh trong suốt buổi lễ."
+      },
+      "zh": {
+        "term": "供文乐师（Cung Văn）",
+        "definition": "端坐于神坛一侧的传统乐师与吟唱者，现场演奏朝文曲牌并吟唱神灵传记。"
+      }
+    },
+    {
+      "id": "hau-dang",
+      "en": {
+        "term": "Hầu Dâng (Ritual Attendants)",
+        "definition": "Trained assistants standing beside the medium to help swiftly change ceremonial robes, fold sashes, hand over dance props, and maintain altar order."
+      },
+      "vi": {
+        "term": "Hầu dâng",
+        "definition": "Những người phụ tá đứng bên cạnh thanh đồng để hỗ trợ thay khăn áo, trao đạo cụ múa (quạt, kiếm, mái chèo) và giữ sự trang nghiêm trong suốt vấn hầu."
+      },
+      "zh": {
+        "term": "侍仪人员（Hầu Dâng）",
+        "definition": "立于灵媒身旁的专职助手，负责在红巾掩护下协助更换礼袍、递送道具并维持仪式秩序。"
+      }
+    },
+    {
+      "id": "khan-phu-dien",
+      "en": {
+        "term": "Khăn Phủ Diện (Crimson Veil)",
+        "definition": "A square red silk veil draped gently over the medium's face and shoulders between spirit sequences, acting as a dignified symbolic curtain during costume transitions."
+      },
+      "vi": {
+        "term": "Khăn phủ diện",
+        "definition": "Tấm khăn lụa đỏ phủ nhẹ lên gương mặt thanh đồng giữa các giá hầu, đóng vai trò như bức màn trang nghiêm đánh dấu chuyển tiếp từ giá Thánh trước sang giá tiếp theo."
+      },
+      "zh": {
+        "term": "覆面红巾（Khăn Phủ Diện）",
+        "definition": "在切换神驾时轻覆于灵媒面肩的红丝巾，犹如庄重的仪式帷幕，标志着进入下一位神灵序列。"
+      }
+    },
+    {
+      "id": "gia-hau",
+      "en": {
+        "term": "Giá Hầu (Spirit Sequence)",
+        "definition": "An individual chapter within a Hầu Đồng ceremony honoring one specific deity—with its own palace color, embroidered tunic, Chầu Văn hymn, and dance props."
+      },
+      "vi": {
+        "term": "Giá hầu",
+        "definition": "Một phân đoạn riêng biệt trong vấn hầu tôn vinh một vị Thánh cụ thể, gắn với sắc áo, bài văn chầu, đạo cụ và điệu múa đặc trưng."
+      },
+      "zh": {
+        "term": "神驾 / 驾次（Giá Hầu）",
+        "definition": "候童仪式中敬奉特定神灵的独立篇章，配有专属色彩礼袍、朝文曲牌与舞蹈道具。"
+      }
+    },
+    {
+      "id": "tam-toa-thanh-mau",
+      "en": {
+        "term": "Tam Tòa Thánh Mẫu (Three Holy Mothers)",
+        "definition": "The supreme maternal triad of Đạo Mẫu: Mẫu Thượng Thiên (Heaven, Red), Mẫu Thượng Ngàn (Mountains & Forests, Green), and Mẫu Thoải (Water, White)."
+      },
+      "vi": {
+        "term": "Tam Tòa Thánh Mẫu",
+        "definition": "Ba ngôi Thánh Mẫu tối cao trên điện thờ Đạo Mẫu: Mẫu Thượng Thiên (áo Đỏ), Mẫu Thượng Ngàn (áo Xanh lá) và Mẫu Thoải (áo Trắng)."
+      },
+      "zh": {
+        "term": "三座圣母（Tam Tòa Thánh Mẫu）",
+        "definition": "越南母道神坛最高的三位圣母：上天圣母（红）、上千圣母（绿）与水府圣母（白）。"
+      }
+    },
+    {
+      "id": "mau-lieu-hanh",
+      "en": {
+        "term": "Thánh Mẫu Liễu Hạnh (Mother Liễu Hạnh)",
+        "definition": "The supreme Mother Goddess of Đạo Mẫu and sole female among Vietnam's Four Immortals (Tứ Bất Tử), revered for compassion, classical poetry, and women's dignity."
+      },
+      "vi": {
+        "term": "Thánh Mẫu Liễu Hạnh",
+        "definition": "Vị Thánh Mẫu tối tôn của Đạo Mẫu và là nữ thần duy nhất trong Tứ Bất Tử Việt Nam, gắn với đất Phủ Dầy (Nam Định), biểu trưng cho lòng nhân ái, thi ca và phẩm giá phụ nữ Việt."
+      },
+      "zh": {
+        "term": "柳杏圣母（Thánh Mẫu Liễu Hạnh）",
+        "definition": "越南母道最高圣母，也是越南“四不死”中唯一的女神，象征慈悲济世、诗才与女性尊严。"
+      }
+    },
+    {
+      "id": "tu-bat-tu",
+      "en": {
+        "term": "Tứ Bất Tử (Four Immortals)",
+        "definition": "Four foundational mythic protectors in Vietnamese culture: Tản Viên Sơn Thánh, Thánh Gióng, Chử Đồng Tử, and Mother Goddess Liễu Hạnh."
+      },
+      "vi": {
+        "term": "Tứ Bất Tử",
+        "definition": "Bốn vị thánh bất tử tiêu biểu trong tâm thức người Việt: Tản Viên Sơn Thánh, Thánh Gióng, Chử Đồng Tử và Thánh Mẫu Liễu Hạnh."
+      },
+      "zh": {
+        "term": "四不死（Tứ Bất Tử）",
+        "definition": "越南民间信仰中的四位永恒圣贤：伞圆山圣、扶董天王圣勇、褚童子与柳杏圣母。"
+      }
+    },
+    {
+      "id": "ngu-vi-ton-quan",
+      "en": {
+        "term": "Ngũ Vị Tôn Quan (Five Great Mandarins)",
+        "definition": "Five high-ranking celestial and historical mandarin guardians positioned directly below the Holy Mothers, overseeing justice, governance, and the Four Palaces."
+      },
+      "vi": {
+        "term": "Ngũ vị Tôn Quan",
+        "definition": "Năm vị Quan Lớn hàng đầu dưới ngôi Thánh Mẫu (từ Quan Lớn Đệ Nhất tới Quan Lớn Đệ Ngũ), đại diện cho kỷ cương, bảo hộ đất nước và cai quản các phủ."
+      },
+      "zh": {
+        "term": "五位尊官（Ngũ Vị Tôn Quan）",
+        "definition": "位居圣母之下的五位高级尊官守护神，象征公正秩序与护国安民。"
+      }
+    },
+    {
+      "id": "tien-phat-hau-mau",
+      "en": {
+        "term": "Tiền Phật Hậu Mẫu",
+        "definition": "Literally \"Buddha in front, Mother Goddess in back\"—a traditional Northern Vietnamese temple layout showing peaceful coexistence between Buddhism and indigenous Đạo Mẫu."
+      },
+      "vi": {
+        "term": "Tiền Phật hậu Mẫu",
+        "definition": "Kiến trúc thờ tự đặc trưng ở miền Bắc Việt Nam (thờ Phật ở chính điện phía trước, thờ Thánh Mẫu ở điện phía sau), thể hiện sự giao hòa uyển chuyển giữa Phật giáo và Đạo Mẫu bản địa."
+      },
+      "zh": {
+        "term": "前佛后母（Tiền Phật Hậu Mẫu）",
+        "definition": "越南北部寺庙“佛殿在前、圣母殿在后”的经典格局，体现外来佛教与本土母道信仰的和谐共存。"
+      }
+    },
+    {
+      "id": "phat-loc",
+      "en": {
+        "term": "Phát Lộc (Sharing Blessings)",
+        "definition": "The joyful moment near the close of a spirit sequence when small everyday tokens (fruit, cakes, tea) are shared with attendees to symbolize communal goodwill and gratitude."
+      },
+      "vi": {
+        "term": "Phát lộc",
+        "definition": "Nghi thức chia sẻ những phần quà nhỏ giản dị (hoa quả, bánh kẹo, chè) cho người dự lễ vào cuối giá hầu, mang ý nghĩa sẻ chia niềm vui và gắn kết cộng đồng."
+      },
+      "zh": {
+        "term": "赐福分礼（Phát Lộc）",
+        "definition": "神驾临近尾声时向现场社区民众分发水果、茶点等小礼品的温馨环节，象征善意分享与团圆祝福。"
+      }
+    },
+    {
+      "id": "dan-nguyet",
+      "en": {
+        "term": "Đàn Nguyệt (Moon Lute)",
+        "definition": "Vietnam's iconic round two-string lute with tall bamboo frets whose expressive pitch bends lead every Chầu Văn vocal melody."
+      },
+      "vi": {
+        "term": "Đàn nguyệt (Đàn kìm)",
+        "definition": "Cây đàn hai dây hộp tròn tựa mặt trăng với phím cao, là nhạc cụ giữ linh hồn giai điệu và luyến láy chủ đạo trong dàn nhạc Hát Chầu văn."
+      },
+      "zh": {
+        "term": "越南月琴（Đàn Nguyệt）",
+        "definition": "圆如满月的传统双弦弹拨乐器，以细腻的按弦滑音引领所有朝文音乐声腔。"
+      }
+    },
+    {
+      "id": "phu-day",
+      "en": {
+        "term": "Phủ Dầy (Nam Định)",
+        "definition": "Vietnam's largest historic sanctuary complex dedicated to Mother Goddess Liễu Hạnh, famous for its annual 3rd lunar month festival (\"Tháng Ba giỗ Mẹ\")."
+      },
+      "vi": {
+        "term": "Phủ Dầy (Nam Định)",
+        "definition": "Quần thể di tích thờ Thánh Mẫu Liễu Hạnh lớn nhất cả nước tại Vụ Bản (Nam Định), nổi tiếng với lễ hội truyền thống tháng Ba âm lịch (\"Tháng Tám giỗ Cha, tháng Ba giỗ Mẹ\")."
+      },
+      "zh": {
+        "term": "府曳庙群（Phủ Dầy）",
+        "definition": "位于越南南定省务本县的柳杏圣母最大历史圣地，每年农历三月举办盛大庙会。"
+      }
+    }
+  ],
+  "festivals_2026_2028": [
+    {
+      "id": "khaiha-thacbo",
+      "lunar_dd_mm": "07/01",
+      "palace": "nhac",
+      "solar_gmt7": {
+        "2026": "2026-02-23",
+        "2027": "2027-02-12",
+        "2028": "2028-02-01"
+      },
+      "name_en": "Khai Hạ & Lady Thác Bờ Festival",
+      "name_vi": "Lễ Khai Hạ & Tiệc Chúa Thác Bờ",
+      "name_zh": "开夏节与沱江岸主庙会",
+      "shrine_id": "chuatb"
+    },
+    {
+      "id": "thuong-nguyen",
+      "lunar_dd_mm": "15/01",
+      "palace": "thien",
+      "solar_gmt7": {
+        "2026": "2026-03-03",
+        "2027": "2027-02-20",
+        "2028": "2028-02-09"
+      },
+      "name_en": "First Full Moon (Thượng Nguyên) & First Great Mandarin Feast",
+      "name_vi": "Rằm Tháng Giêng (Thượng Nguyên) & Tiệc Quan Lớn Đệ Nhất",
+      "name_zh": "上元节与第一尊官祭典",
+      "shrine_id": "phutayho"
+    },
+    {
+      "id": "chua-nguyet-ho",
+      "lunar_dd_mm": "16/02",
+      "palace": "nhac",
+      "solar_gmt7": {
+        "2026": "2026-04-03",
+        "2027": "2027-03-23",
+        "2028": "2028-03-11"
+      },
+      "name_en": "Lady Nguyệt Hồ Feast Day",
+      "name_vi": "Tiệc Chúa Nguyệt Hồ (Bắc Giang)",
+      "name_zh": "月湖主祭典（北江）",
+      "shrine_id": "chuanh"
+    },
+    {
+      "id": "quan-tuan-xuan",
+      "lunar_dd_mm": "25/02",
+      "palace": "thoai",
+      "solar_gmt7": {
+        "2026": "2026-04-12",
+        "2027": "2027-04-01",
+        "2028": "2028-03-20"
+      },
+      "name_en": "Spring Feast of Fifth Great Mandarin Tuần Tranh",
+      "name_vi": "Tiệc Xuân Quan Lớn Tuần Tranh (Đền Tranh)",
+      "name_zh": "第五尊官巡争春季祭典",
+      "shrine_id": "quanngu"
+    },
+    {
+      "id": "mau-lieu-hanh",
+      "lunar_dd_mm": "03/03",
+      "palace": "thien",
+      "solar_gmt7": {
+        "2026": "2026-04-19",
+        "2027": "2027-04-09",
+        "2028": "2028-03-28"
+      },
+      "name_en": "Main Feast of Holy Mother Liễu Hạnh (Phủ Dầy Festival)",
+      "name_vi": "Chính Tiệc Thánh Mẫu Liễu Hạnh — Lễ hội Phủ Dầy",
+      "name_zh": "柳杏圣母大典（府曳庙会）",
+      "shrine_id": "tamtoa"
+    },
+    {
+      "id": "quan-de-nhi",
+      "lunar_dd_mm": "10/05",
+      "palace": "nhac",
+      "solar_gmt7": {
+        "2026": "2026-06-24",
+        "2027": "2027-06-14",
+        "2028": "2028-06-02"
+      },
+      "name_en": "Second Great Mandarin (Giám Sát) Feast",
+      "name_vi": "Tiệc Quan Lớn Đệ Nhị Giám Sát",
+      "name_zh": "第二尊官监察祭典",
+      "shrine_id": "chaudn"
+    },
+    {
+      "id": "quan-tuan-he",
+      "lunar_dd_mm": "25/05",
+      "palace": "thoai",
+      "solar_gmt7": {
+        "2026": "2026-07-09",
+        "2027": "2027-06-29",
+        "2028": "2028-06-17"
+      },
+      "name_en": "Summer Main Feast of Mandarin Tuần Tranh",
+      "name_vi": "Tiệc Hạ Quan Lớn Đệ Ngũ Tuần Tranh",
+      "name_zh": "第五尊官巡争夏季大典",
+      "shrine_id": "quanngu"
+    },
+    {
+      "id": "co-bo-thoai",
+      "lunar_dd_mm": "12/06",
+      "palace": "thoai",
+      "solar_gmt7": {
+        "2026": "2026-07-25",
+        "2027": "2027-07-15",
+        "2028": "2028-08-02"
+      },
+      "name_en": "Third Damsel Cô Bơ Water Palace Feast",
+      "name_vi": "Tiệc Cô Bơ Thoải Phủ (Đền Ba Bông)",
+      "name_zh": "水府三姑（波姑）祭典",
+      "shrine_id": "cobo"
+    },
+    {
+      "id": "quan-de-tam",
+      "lunar_dd_mm": "24/06",
+      "palace": "thoai",
+      "solar_gmt7": {
+        "2026": "2026-08-06",
+        "2027": "2027-07-27",
+        "2028": "2028-08-14"
+      },
+      "name_en": "Third Great Mandarin of Water Palace Feast",
+      "name_vi": "Tiệc Quan Lớn Đệ Tam Thoải Phủ (Đền Lảnh Giang)",
+      "name_zh": "水府第三尊官祭典（冷江庙）",
+      "shrine_id": "quantam"
+    },
+    {
+      "id": "ong-hoang-bay",
+      "lunar_dd_mm": "17/07",
+      "palace": "nhac",
+      "solar_gmt7": {
+        "2026": "2026-08-29",
+        "2027": "2027-08-18",
+        "2028": "2028-09-05"
+      },
+      "name_en": "Seventh Prince Ông Hoàng Bảy Feast (Bảo Hà Temple)",
+      "name_vi": "Chính Tiệc Ông Hoàng Bảy (Đền Bảo Hà)",
+      "name_zh": "七皇子祭典（老街保河庙）",
+      "shrine_id": "ongbay"
+    },
+    {
+      "id": "duc-thanh-tran",
+      "lunar_dd_mm": "20/08",
+      "palace": "tran",
+      "solar_gmt7": {
+        "2026": "2026-09-30",
+        "2027": "2027-09-20",
+        "2028": "2028-10-08"
+      },
+      "name_en": "Feast of Saint Trần Hưng Đạo (\"Eighth Month Father's Feast\")",
+      "name_vi": "Tiệc Đức Thánh Trần Hưng Đạo (\"Tháng Tám giỗ Cha\")",
+      "name_zh": "陈兴道圣父祭典（“八月父忌”）",
+      "shrine_id": "tamtoa"
+    },
+    {
+      "id": "den-dong-bang",
+      "lunar_dd_mm": "22/08",
+      "palace": "thoai",
+      "solar_gmt7": {
+        "2026": "2026-10-02",
+        "2027": "2027-09-22",
+        "2028": "2028-10-10"
+      },
+      "name_en": "Đồng Bằng Temple Festival (King Bát Hải Động Đình)",
+      "name_vi": "Lễ hội Đền Đồng Bằng (Vua Cha Bát Hải Động Đình)",
+      "name_zh": "同平庙会（八海洞庭父王）",
+      "shrine_id": "quannhat"
+    },
+    {
+      "id": "co-chin-song-son",
+      "lunar_dd_mm": "09/09",
+      "palace": "thien",
+      "solar_gmt7": {
+        "2026": "2026-10-18",
+        "2027": "2027-10-08",
+        "2028": "2028-10-26"
+      },
+      "name_en": "Ninth Damsel Cô Chín Feast (Sòng Sơn)",
+      "name_vi": "Tiệc Cô Chín Sòng Sơn (Đền Cô Chín Giếng)",
+      "name_zh": "九姑祭典（清化松庙）",
+      "shrine_id": "cochin"
+    },
+    {
+      "id": "chau-be-bac-le",
+      "lunar_dd_mm": "20/09",
+      "palace": "nhac",
+      "solar_gmt7": {
+        "2026": "2026-10-29",
+        "2027": "2027-10-19",
+        "2028": "2028-11-06"
+      },
+      "name_en": "Bắc Lệ Temple Festival (Chầu Bé Thượng Ngàn)",
+      "name_vi": "Lễ hội Đền Bắc Lệ — Tiệc Chầu Bé Thượng Ngàn",
+      "name_zh": "北丽庙会（上千小夫人）",
+      "shrine_id": "chaube"
+    },
+    {
+      "id": "ong-hoang-muoi",
+      "lunar_dd_mm": "10/10",
+      "palace": "dia",
+      "solar_gmt7": {
+        "2026": "2026-11-18",
+        "2027": "2027-11-07",
+        "2028": "2028-11-25"
+      },
+      "name_en": "Tenth Prince Ông Hoàng Mười Feast (Nghệ An)",
+      "name_vi": "Chính Tiệc Ông Hoàng Mười (Nghệ An)",
+      "name_zh": "十皇子祭典（义安省）",
+      "shrine_id": "ongmuoi"
+    },
+    {
+      "id": "chau-de-nhi",
+      "lunar_dd_mm": "10/11",
+      "palace": "nhac",
+      "solar_gmt7": {
+        "2026": "2026-12-18",
+        "2027": "2027-12-07",
+        "2028": "2028-12-25"
+      },
+      "name_en": "Second Lady Chầu Đệ Nhị Feast (Đông Cuông Temple)",
+      "name_vi": "Tiệc Chầu Đệ Nhị Thượng Ngàn (Đền Đông Cuông)",
+      "name_zh": "上千二夫人祭典（东光庙）",
+      "shrine_id": "chaudn"
+    }
+  ]
+}
