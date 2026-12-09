@@ -17,6 +17,8 @@ Maintained by the **[ADELA Đạo Mẫu Digital Heritage Archive](https://daomau
 - **Trilingual Cultural Glossary (18 Terms):** https://daomau.adela.com.vn/en/glossary/
 - **3D Interactive Temple Sanctuary (Free Web):** https://daomau.adela.com.vn/pl/?ngu=en
 - **Machine-Readable AI Knowledge Base:** https://daomau.adela.com.vn/llms-full.txt
+- **Pantheon & 7-Rank Taxonomy Guide (36 Giá Đồng):** [English](https://daomau.adela.com.vn/en/heritage/dao-mau-pantheon-36-rituals-seven-ranks/) · [Tiếng Việt](https://daomau.adela.com.vn/vi/di-san/he-thong-36-gia-dong-va-7-ban-tu-phu/) · [中文](https://daomau.adela.com.vn/zh/heritage/dao-mau-pantheon-36-rituals-seven-ranks/)
+
 
 ---
 
