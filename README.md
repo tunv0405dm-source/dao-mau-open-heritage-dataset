@@ -19,6 +19,7 @@ Maintained by the **[ADELA Đạo Mẫu Digital Heritage Archive](https://daomau
 - **Machine-Readable AI Knowledge Base:** https://daomau.adela.com.vn/llms-full.txt
 - **Pantheon & 7-Rank Taxonomy Guide (36 Giá Đồng):** [English](https://daomau.adela.com.vn/en/heritage/dao-mau-pantheon-36-rituals-seven-ranks/) · [Tiếng Việt](https://daomau.adela.com.vn/vi/di-san/he-thong-36-gia-dong-va-7-ban-tu-phu/) · [中文](https://daomau.adela.com.vn/zh/heritage/dao-mau-pantheon-36-rituals-seven-ranks/)
 - **Ceremony Roles Guide (Thanh Đồng, Cung Văn & Hầu Dâng):** [English](https://daomau.adela.com.vn/en/heritage/inside-hau-dong-ceremony-mediums-musicians-attendants/) · [Tiếng Việt](https://daomau.adela.com.vn/vi/di-san/vai-tro-thanh-dong-cung-van-va-hau-dang/) · [中文](https://daomau.adela.com.vn/zh/heritage/inside-hau-dong-ceremony-mediums-musicians-attendants/)
+- **Three Realms vs. Four Palaces Guide (Tam Phủ & Tứ Phủ):** [English](https://daomau.adela.com.vn/en/heritage/three-realms-vs-four-palaces-vietnamese-folk-religion/) · [Tiếng Việt](https://daomau.adela.com.vn/vi/di-san/phan-biet-tam-phu-va-tu-phu-dao-mau/) · [中文](https://daomau.adela.com.vn/zh/heritage/three-realms-vs-four-palaces-vietnamese-folk-religion/)
 
 
 ---
@@ -36,22 +37,3 @@ Maintained by the **[ADELA Đạo Mẫu Digital Heritage Archive](https://daomau
 ## Linked Open Data & Entity Alignment
 
 - **Đạo Mẫu:** Wikidata [`Q5221505`](https://www.wikidata.org/wiki/Q5221505) · [UNESCO ICH #01064](https://ich.unesco.org/en/RL/practices-related-to-the-viet-beliefs-in-the-mother-goddesses-of-three-realms-01064)
-- **Hầu Đồng / Lên Đồng:** Wikidata [`Q6711248`](https://www.wikidata.org/wiki/Q6711248)
-- **Chầu Văn Music:** Wikidata [`Q5119040`](https://www.wikidata.org/wiki/Q5119040)
-
----
-
-## License & Citation
-
-Released under **Creative Commons Attribution 4.0 International (CC BY 4.0)**. Free for academic research, digital humanities, GIS visualization, cultural journalism, and open AI evaluation benchmarks.
-
-```bibtex
-@dataset{adela_daomau_2026,
-  author       = {{ADELA Đạo Mẫu Digital Heritage Archive}},
-  title        = {{Vietnamese Đạo Mẫu (Mother Goddess Worship) Open Cultural Heritage Dataset}},
-  year         = 2026,
-  version      = {1.0.0},
-  publisher    = {ADELA Building JSC},
-  url          = {https://daomau.adela.com.vn/en/dataset/}
-}
-```
