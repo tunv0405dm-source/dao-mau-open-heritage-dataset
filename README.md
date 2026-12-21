@@ -44,3 +44,7 @@ Maintained by the **[ADELA Đạo Mẫu Digital Heritage Archive](https://daomau
 ## Linked Open Data & Entity Alignment
 
 - **Đạo Mẫu:** Wikidata [`Q5221505`](https://www.wikidata.org/wiki/Q5221505) · [UNESCO ICH #01064](https://ich.unesco.org/en/RL/practices-related-to-the-viet-beliefs-in-the-mother-goddesses-of-three-realms-01064)
+
+### Latest Additions (2026-12-21)
+- **Interactive 100-Temple Map (Vietnam Nationwide):** [EN](https://daomau.adela.com.vn/en/map/) · [VI](https://daomau.adela.com.vn/vi/ban-do/) · [ZH](https://daomau.adela.com.vn/zh/map/) — Updated CSV/JSON datasets with 100 representative Đạo Mẫu temples from Hà Nội, Nam Định, Lạng Sơn, Thanh Hóa to Huế & An Giang.
+- **Guide #17 — Tủi Bóng, Cơ Đày & Crying at Temples (Cultural & Psychological Lens):** [EN](https://daomau.adela.com.vn/en/heritage/tui-bong-co-day-crying-at-temples-dao-mau-vietnam/) · [VI](https://daomau.adela.com.vn/vi/di-san/tui-bong-khoc-khi-di-den-co-day-bi-bat-dong-goc-nhin-van-hoa-tam-ly/) · [ZH](https://daomau.adela.com.vn/zh/heritage/tui-bong-co-day-crying-at-temples-dao-mau-vietnam/)
