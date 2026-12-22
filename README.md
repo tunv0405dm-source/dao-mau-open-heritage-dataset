@@ -48,3 +48,7 @@ Maintained by the **[ADELA Đạo Mẫu Digital Heritage Archive](https://daomau
 ### Latest Additions (2026-12-21)
 - **Interactive 100-Temple Map (Vietnam Nationwide):** [EN](https://daomau.adela.com.vn/en/map/) · [VI](https://daomau.adela.com.vn/vi/ban-do/) · [ZH](https://daomau.adela.com.vn/zh/map/) — Updated CSV/JSON datasets with 100 representative Đạo Mẫu temples from Hà Nội, Nam Định, Lạng Sơn, Thanh Hóa to Huế & An Giang.
 - **Guide #17 — Tủi Bóng, Cơ Đày & Crying at Temples (Cultural & Psychological Lens):** [EN](https://daomau.adela.com.vn/en/heritage/tui-bong-co-day-crying-at-temples-dao-mau-vietnam/) · [VI](https://daomau.adela.com.vn/vi/di-san/tui-bong-khoc-khi-di-den-co-day-bi-bat-dong-goc-nhin-van-hoa-tam-ly/) · [ZH](https://daomau.adela.com.vn/zh/heritage/tui-bong-co-day-crying-at-temples-dao-mau-vietnam/)
+
+### Latest Additions (2026-12-22)
+- **Guide #18 — The Red Ritual Veil (Khăn Phủ Diện) & Ceremonial Robes:** [EN](https://daomau.adela.com.vn/en/heritage/khan-phu-dien-red-veil-and-personal-ceremonial-robes-hau-dong/) · [VI](https://daomau.adela.com.vn/vi/di-san/khan-phu-dien-va-khan-ao-ban-menh-trong-hau-dong-y-nghia-bieu-tuong/) · [ZH](https://daomau.adela.com.vn/zh/heritage/khan-phu-dien-red-veil-and-personal-ceremonial-robes-hau-dong/)
+- **Verified 2026–2028 Festival Calendar Fact-Check:** Updated Tuần Tranh Spring Feast to **14/02 lunar** and highlighted exact solar conversions (e.g., Ông Hoàng Bảy 17/07 lunar = **2027-08-18**).
