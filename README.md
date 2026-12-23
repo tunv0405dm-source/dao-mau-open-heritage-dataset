@@ -52,3 +52,6 @@ Maintained by the **[ADELA Đạo Mẫu Digital Heritage Archive](https://daomau
 ### Latest Additions (2026-12-22)
 - **Guide #18 — The Red Ritual Veil (Khăn Phủ Diện) & Ceremonial Robes:** [EN](https://daomau.adela.com.vn/en/heritage/khan-phu-dien-red-veil-and-personal-ceremonial-robes-hau-dong/) · [VI](https://daomau.adela.com.vn/vi/di-san/khan-phu-dien-va-khan-ao-ban-menh-trong-hau-dong-y-nghia-bieu-tuong/) · [ZH](https://daomau.adela.com.vn/zh/heritage/khan-phu-dien-red-veil-and-personal-ceremonial-robes-hau-dong/)
 - **Verified 2026–2028 Festival Calendar Fact-Check:** Updated Tuần Tranh Spring Feast to **14/02 lunar** and highlighted exact solar conversions (e.g., Ông Hoàng Bảy 17/07 lunar = **2027-08-18**).
+
+### Latest Additions (2026-12-23)
+- **Guide #19 — Ông Hoàng Bảy (Bảo Hà) vs. Ông Hoàng Mười (Nghệ An):** [EN](https://daomau.adela.com.vn/en/heritage/ong-hoang-bay-vs-ong-hoang-muoi-comparing-vietnam-sacred-princes/) · [VI](https://daomau.adela.com.vn/vi/di-san/so-sanh-ong-hoang-bay-bao-ha-va-ong-hoang-muoi-nghe-an-lich-su-bieu-tuong/) · [ZH](https://daomau.adela.com.vn/zh/heritage/ong-hoang-bay-vs-ong-hoang-muoi-comparing-vietnam-sacred-princes/)
