@@ -55,3 +55,6 @@ Maintained by the **[ADELA Đạo Mẫu Digital Heritage Archive](https://daomau
 
 ### Latest Additions (2026-12-23)
 - **Guide #19 — Ông Hoàng Bảy (Bảo Hà) vs. Ông Hoàng Mười (Nghệ An):** [EN](https://daomau.adela.com.vn/en/heritage/ong-hoang-bay-vs-ong-hoang-muoi-comparing-vietnam-sacred-princes/) · [VI](https://daomau.adela.com.vn/vi/di-san/so-sanh-ong-hoang-bay-bao-ha-va-ong-hoang-muoi-nghe-an-lich-su-bieu-tuong/) · [ZH](https://daomau.adela.com.vn/zh/heritage/ong-hoang-bay-vs-ong-hoang-muoi-comparing-vietnam-sacred-princes/)
+
+### Latest Additions (2026-12-25)
+- **Guide #20 — Why "Thoải Phủ" Instead of "Thủy Phủ"? (Hán–Nôm Naming Taboos & Water Palace):** [EN](https://daomau.adela.com.vn/en/heritage/why-thoai-phu-not-thuy-phu-vietnamese-water-palace-dao-mau/) · [VI](https://daomau.adela.com.vn/vi/di-san/chu-thoai-trong-thoai-phu-vi-sao-khong-goi-la-thuy-phu/) · [ZH](https://daomau.adela.com.vn/zh/heritage/why-thoai-phu-not-thuy-phu-vietnamese-water-palace-dao-mau/)
