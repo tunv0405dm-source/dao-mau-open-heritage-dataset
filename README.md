@@ -58,3 +58,6 @@ Maintained by the **[ADELA Đạo Mẫu Digital Heritage Archive](https://daomau
 
 ### Latest Additions (2026-12-25)
 - **Guide #20 — Why "Thoải Phủ" Instead of "Thủy Phủ"? (Hán–Nôm Naming Taboos & Water Palace):** [EN](https://daomau.adela.com.vn/en/heritage/why-thoai-phu-not-thuy-phu-vietnamese-water-palace-dao-mau/) · [VI](https://daomau.adela.com.vn/vi/di-san/chu-thoai-trong-thoai-phu-vi-sao-khong-goi-la-thuy-phu/) · [ZH](https://daomau.adela.com.vn/zh/heritage/why-thoai-phu-not-thuy-phu-vietnamese-water-palace-dao-mau/)
+
+### Latest Additions (2026-12-26)
+- **Guide #21 — Tiền Phật Hậu Thánh (How Vietnamese Temples Harmonize Buddhism & Đạo Mẫu):** [EN](https://daomau.adela.com.vn/en/heritage/tien-phat-hau-thanh-buddha-front-saints-back-vietnamese-temples/) · [VI](https://daomau.adela.com.vn/vi/di-san/tien-phat-hau-thanh-cau-truc-phoi-tho-den-chua-bac-bo/) · [ZH](https://daomau.adela.com.vn/zh/heritage/tien-phat-hau-thanh-buddha-front-saints-back-vietnamese-temples/)
