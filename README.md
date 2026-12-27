@@ -61,3 +61,8 @@ Maintained by the **[ADELA Đạo Mẫu Digital Heritage Archive](https://daomau
 
 ### Latest Additions (2026-12-26)
 - **Guide #21 — Tiền Phật Hậu Thánh (How Vietnamese Temples Harmonize Buddhism & Đạo Mẫu):** [EN](https://daomau.adela.com.vn/en/heritage/tien-phat-hau-thanh-buddha-front-saints-back-vietnamese-temples/) · [VI](https://daomau.adela.com.vn/vi/di-san/tien-phat-hau-thanh-cau-truc-phoi-tho-den-chua-bac-bo/) · [ZH](https://daomau.adela.com.vn/zh/heritage/tien-phat-hau-thanh-buddha-front-saints-back-vietnamese-temples/)
+
+### Bài 22 (2026-12-27): Tết 2027 Temple Prayer & Vegetarian Offerings Guide
+- **VI:** https://daomau.adela.com.vn/vi/di-san/van-khan-di-le-den-phu-dau-nam-2027-sam-le-chay/
+- **EN:** https://daomau.adela.com.vn/en/heritage/vietnamese-temple-prayer-guide-tet-2027-vegetarian-offerings/
+- **ZH:** https://daomau.adela.com.vn/zh/heritage/vietnamese-temple-prayer-guide-tet-2027-vegetarian-offerings/
