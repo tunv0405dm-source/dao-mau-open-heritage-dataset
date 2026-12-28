@@ -66,3 +66,8 @@ Maintained by the **[ADELA Đạo Mẫu Digital Heritage Archive](https://daomau
 - **VI:** https://daomau.adela.com.vn/vi/di-san/van-khan-di-le-den-phu-dau-nam-2027-sam-le-chay/
 - **EN:** https://daomau.adela.com.vn/en/heritage/vietnamese-temple-prayer-guide-tet-2027-vegetarian-offerings/
 - **ZH:** https://daomau.adela.com.vn/zh/heritage/vietnamese-temple-prayer-guide-tet-2027-vegetarian-offerings/
+
+### Bài 23 (2026-12-28): Bà Chúa Kho Temple (Bắc Ninh) Spring 2027 Guide
+- **VI:** https://daomau.adela.com.vn/vi/di-san/den-ba-chua-kho-bac-ninh-dau-xuan-2027-ngay-tiec-vay-loc/
+- **EN:** https://daomau.adela.com.vn/en/heritage/ba-chua-kho-temple-bac-ninh-spring-2027-festival-etiquette/
+- **ZH:** https://daomau.adela.com.vn/zh/heritage/ba-chua-kho-temple-bac-ninh-spring-2027-festival-etiquette/
