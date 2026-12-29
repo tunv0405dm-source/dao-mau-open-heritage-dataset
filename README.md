@@ -74,3 +74,8 @@ Maintained by the **[ADELA Đạo Mẫu Digital Heritage Archive](https://daomau
 
 - **Bài 24 (2026-12-29) — What Is Hầu Đồng? (Core Pillar):** [VI](https://daomau.adela.com.vn/vi/di-san/hau-dong-la-gi-cau-truc-van-hau-nghe-thuat-va-hieu-lam/) · [EN](https://daomau.adela.com.vn/en/heritage/what-is-hau-dong-ceremony-structure-art-myths-vietnam/) · [ZH](https://daomau.adela.com.vn/zh/heritage/what-is-hau-dong-ceremony-structure-art-myths-vietnam/)
 - **Interactive Practice Academy (/hv/):** [Học viện Đạo Mẫu (MediaPipe Pose, browser-local, free intro rituals)](https://daomau.adela.com.vn/hv/)
+
+### Bài 25 — Văn Khấn Gia Tiên Cuối Năm, Lễ Chạp, Tất Niên & Giao Thừa Tết Đinh Mùi 2027 (2026-12-29)
+- VI: https://daomau.adela.com.vn/vi/di-san/van-khan-gia-tien-cuoi-nam-le-chap-tat-nien-giao-thua-tet-2027/
+- EN: https://daomau.adela.com.vn/en/heritage/vietnamese-year-end-ancestor-worship-tat-nien-giao-thua-tet-2027/
+- ZH: https://daomau.adela.com.vn/zh/heritage/vietnamese-year-end-ancestor-worship-tat-nien-giao-thua-tet-2027/
