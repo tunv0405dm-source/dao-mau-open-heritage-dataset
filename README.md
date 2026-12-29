@@ -71,3 +71,6 @@ Maintained by the **[ADELA Đạo Mẫu Digital Heritage Archive](https://daomau
 - **VI:** https://daomau.adela.com.vn/vi/di-san/den-ba-chua-kho-bac-ninh-dau-xuan-2027-ngay-tiec-vay-loc/
 - **EN:** https://daomau.adela.com.vn/en/heritage/ba-chua-kho-temple-bac-ninh-spring-2027-festival-etiquette/
 - **ZH:** https://daomau.adela.com.vn/zh/heritage/ba-chua-kho-temple-bac-ninh-spring-2027-festival-etiquette/
+
+- **Bài 24 (2026-12-29) — What Is Hầu Đồng? (Core Pillar):** [VI](https://daomau.adela.com.vn/vi/di-san/hau-dong-la-gi-cau-truc-van-hau-nghe-thuat-va-hieu-lam/) · [EN](https://daomau.adela.com.vn/en/heritage/what-is-hau-dong-ceremony-structure-art-myths-vietnam/) · [ZH](https://daomau.adela.com.vn/zh/heritage/what-is-hau-dong-ceremony-structure-art-myths-vietnam/)
+- **Interactive Practice Academy (/hv/):** [Học viện Đạo Mẫu (MediaPipe Pose, browser-local, free intro rituals)](https://daomau.adela.com.vn/hv/)
