@@ -79,3 +79,9 @@ Maintained by the **[ADELA Đạo Mẫu Digital Heritage Archive](https://daomau
 - VI: https://daomau.adela.com.vn/vi/di-san/van-khan-gia-tien-cuoi-nam-le-chap-tat-nien-giao-thua-tet-2027/
 - EN: https://daomau.adela.com.vn/en/heritage/vietnamese-year-end-ancestor-worship-tat-nien-giao-thua-tet-2027/
 - ZH: https://daomau.adela.com.vn/zh/heritage/vietnamese-year-end-ancestor-worship-tat-nien-giao-thua-tet-2027/
+
+### Bài 26 — One-Day Đạo Mẫu Cultural Tour in Hanoi: Phủ Tây Hồ & Sóc Sơn (2026-12-30)
+- VI: https://daomau.adela.com.vn/vi/di-san/lich-trinh-du-lich-van-hoa-dao-mau-1-ngay-ha-noi-phu-tay-ho-soc-son/
+- EN: https://daomau.adela.com.vn/en/heritage/one-day-dao-mau-cultural-tour-hanoi-phu-tay-ho-soc-son/
+- ZH: https://daomau.adela.com.vn/zh/heritage/one-day-dao-mau-cultural-tour-hanoi-phu-tay-ho-soc-son/
+- Interactive Tết 2027 Tool: [Tra cứu Sao chiếu mệnh & Hạn năm 2027](https://daomau.adela.com.vn/vi/tra-sao-giai-han-2027/)
