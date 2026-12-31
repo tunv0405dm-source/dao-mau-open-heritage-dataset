@@ -85,3 +85,14 @@ Maintained by the **[ADELA Đạo Mẫu Digital Heritage Archive](https://daomau
 - EN: https://daomau.adela.com.vn/en/heritage/one-day-dao-mau-cultural-tour-hanoi-phu-tay-ho-soc-son/
 - ZH: https://daomau.adela.com.vn/zh/heritage/one-day-dao-mau-cultural-tour-hanoi-phu-tay-ho-soc-son/
 - Interactive Tết 2027 Tool: [Tra cứu Sao chiếu mệnh & Hạn năm 2027](https://daomau.adela.com.vn/vi/tra-sao-giai-han-2027/)
+### Bài 27 — 2-Day Hanoi to Phủ Dầy & Trần Temple Spiritual Heritage Itinerary 2027 (2026-12-31)
+- VI: https://daomau.adela.com.vn/vi/di-san/lich-trinh-du-lich-tam-linh-ha-noi-phu-day-den-tran-2-ngay-1-dem-2027/
+- EN: https://daomau.adela.com.vn/en/heritage/2-day-hanoi-to-phu-day-tran-temple-spiritual-heritage-itinerary-2027/
+- ZH: https://daomau.adela.com.vn/zh/heritage/2027-hanoi-phu-day-tran-temple-2-day-spiritual-heritage-itinerary/
+- Pinterest Pin #52 (AI-modified labeled): https://www.pinterest.com/pin/947304102895986330/
+
+### Trilingual Tết 2027 Tools & Community Carpool (VI / EN / ZH-Hans)
+- **Tạo văn khấn Tết 2027 / Prayer Generator:** [VI](https://daomau.adela.com.vn/vi/tao-van-khan-tet-2027/) · [EN](https://daomau.adela.com.vn/en/tet-2027-prayer-generator/) · [ZH](https://daomau.adela.com.vn/zh/tet-2027-prayer-generator/)
+- **Tìm đền phủ gần tôi / Temples Near Me (GPS):** [VI](https://daomau.adela.com.vn/vi/den-phu-gan-day/) · [EN](https://daomau.adela.com.vn/en/temples-near-me/) · [ZH](https://daomau.adela.com.vn/zh/temples-near-me/)
+- **Tra sao chiếu mệnh 2027 / Destiny Star Lookup:** [VI](https://daomau.adela.com.vn/vi/tra-sao-giai-han-2027/) · [EN](https://daomau.adela.com.vn/en/vietnamese-2027-destiny-star-calculator/) · [ZH](https://daomau.adela.com.vn/zh/vietnamese-2027-destiny-star-calculator/)
+- **Đi lễ chung xe / Temple Carpool (Supabase RLS/RPC):** [VI](https://daomau.adela.com.vn/vi/di-le-chung-xe/) · [EN](https://daomau.adela.com.vn/en/temple-carpool/) · [ZH](https://daomau.adela.com.vn/zh/temple-carpool/)
