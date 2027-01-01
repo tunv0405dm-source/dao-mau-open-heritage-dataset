@@ -96,3 +96,10 @@ Maintained by the **[ADELA Đạo Mẫu Digital Heritage Archive](https://daomau
 - **Tìm đền phủ gần tôi / Temples Near Me (GPS):** [VI](https://daomau.adela.com.vn/vi/den-phu-gan-day/) · [EN](https://daomau.adela.com.vn/en/temples-near-me/) · [ZH](https://daomau.adela.com.vn/zh/temples-near-me/)
 - **Tra sao chiếu mệnh 2027 / Destiny Star Lookup:** [VI](https://daomau.adela.com.vn/vi/tra-sao-giai-han-2027/) · [EN](https://daomau.adela.com.vn/en/vietnamese-2027-destiny-star-calculator/) · [ZH](https://daomau.adela.com.vn/zh/vietnamese-2027-destiny-star-calculator/)
 - **Đi lễ chung xe / Temple Carpool (Supabase RLS/RPC):** [VI](https://daomau.adela.com.vn/vi/di-le-chung-xe/) · [EN](https://daomau.adela.com.vn/en/temple-carpool/) · [ZH](https://daomau.adela.com.vn/zh/temple-carpool/)
+
+### Bài 28 (2027-01-01) — Chầu Đệ Nhị Thượng Ngàn & Đông Cuông Temple (4-Layer Heritage & Craft Villages)
+- **VI:** https://daomau.adela.com.vn/vi/di-san/chau-de-nhi-thuong-ngan-den-dong-cuong-yen-bai-khan-ao-lang-nghe-nhac-phu/
+- **EN:** https://daomau.adela.com.vn/en/heritage/chau-de-nhi-thuong-ngan-dong-cuong-temple-mountain-palace-craft-heritage/
+- **ZH:** https://daomau.adela.com.vn/zh/heritage/chau-de-nhi-thuong-ngan-dong-cuong-temple-yue-fu-silk-craft-heritage/
+- **Dev.to:** https://dev.to/daomauvietnam/documenting-living-heritage-in-three-scripts-vietnamese-dao-mau-color-taxonomy-craft-data-3833
+- **Verified Fact-Check:** Chầu Đệ Nhị Thượng Ngàn feast date = `02/11` lunar calendar (correcting `10/11` online error); Đông Cuông Temple (Yên Bái) spring festival opens on the first Cat day (ngày Mão) of the 1st lunar month.
