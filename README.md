@@ -103,3 +103,9 @@ Maintained by the **[ADELA Đạo Mẫu Digital Heritage Archive](https://daomau
 - **ZH:** https://daomau.adela.com.vn/zh/heritage/chau-de-nhi-thuong-ngan-dong-cuong-temple-yue-fu-silk-craft-heritage/
 - **Dev.to:** https://dev.to/daomauvietnam/documenting-living-heritage-in-three-scripts-vietnamese-dao-mau-color-taxonomy-craft-data-3833
 - **Verified Fact-Check:** Chầu Đệ Nhị Thượng Ngàn feast date = `02/11` lunar calendar (correcting `10/11` online error); Đông Cuông Temple (Yên Bái) spring festival opens on the first Cat day (ngày Mão) of the 1st lunar month.
+
+### Bài 29 (2027-01-02) — Huế & Điện Hòn Chén (Huệ Nam Điện) 2D1N 5-Layer Spiritual Heritage Guide
+- **VI:** https://daomau.adela.com.vn/vi/di-san/lich-trinh-du-lich-tam-linh-hue-dien-hon-chen-thien-y-a-na-2-ngay-1-dem-2027/
+- **EN:** https://daomau.adela.com.vn/en/heritage/2-day-hue-dien-hon-chen-temple-thien-y-a-na-spiritual-heritage-itinerary-2027/
+- **ZH:** https://daomau.adela.com.vn/zh/heritage/2027-hue-dien-hon-chen-temple-thien-y-a-na-2-day-spiritual-heritage-itinerary/
+- **Dev.to:** https://dev.to/daomauvietnam/structuring-5-layer-cultural-travel-guides-in-three-languages-hue-dien-hon-chen-heritage-case-5fc0
