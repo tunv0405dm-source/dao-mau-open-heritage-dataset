@@ -109,3 +109,6 @@ Maintained by the **[ADELA Đạo Mẫu Digital Heritage Archive](https://daomau
 - **EN:** https://daomau.adela.com.vn/en/heritage/2-day-hue-dien-hon-chen-temple-thien-y-a-na-spiritual-heritage-itinerary-2027/
 - **ZH:** https://daomau.adela.com.vn/zh/heritage/2027-hue-dien-hon-chen-temple-thien-y-a-na-2-day-spiritual-heritage-itinerary/
 - **Dev.to:** https://dev.to/daomauvietnam/structuring-5-layer-cultural-travel-guides-in-three-languages-hue-dien-hon-chen-heritage-case-5fc0
+
+- **Pinterest Pin #53 (Bài 28):** https://www.pinterest.com/pin/947304102896051514/
+- **Pinterest Pin #54 (Bài 29):** https://www.pinterest.com/pin/947304102896051547/
