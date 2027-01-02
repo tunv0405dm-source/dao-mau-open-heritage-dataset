@@ -112,3 +112,9 @@ Maintained by the **[ADELA Đạo Mẫu Digital Heritage Archive](https://daomau
 
 - **Pinterest Pin #53 (Bài 28):** https://www.pinterest.com/pin/947304102896051514/
 - **Pinterest Pin #54 (Bài 29):** https://www.pinterest.com/pin/947304102896051547/
+
+### Bài 30 (2027-01-02) — Kitchen Gods Day (30/01/2027) & Giao Thừa 29 Tết (05/02/2027) + Viral PNG Card Loop
+- **VI:** https://daomau.adela.com.vn/vi/di-san/cam-nang-van-khan-ong-cong-ong-tao-23-thang-chap-va-giao-thua-29-tet-2027/
+- **EN:** https://daomau.adela.com.vn/en/heritage/vietnamese-kitchen-gods-2027-and-tet-eve-29th-day-prayer-guide/
+- **ZH:** https://daomau.adela.com.vn/zh/heritage/2027-vietnam-kitchen-gods-and-lunar-new-year-eve-prayer-guide/
+- **Interactive Tools Upgraded (Canvas PNG download + share link):** /vi/tao-van-khan-tet-2027/, /vi/tra-sao-giai-han-2027/ (and EN/ZH equivalents).
